@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 align="center" style="color:#003366;">Student Profile</h1>
+
+<h3 class="section-title">Search Student Profile</h3>
+
+<center>
+    <p>Enter Registration Number</p>
+    <input type="text" id="regno" placeholder="Registration Number">
+    <br><br>
+    <button onclick="getStudent()">View Profile</button>
+</center>
+
+<br>
+
+<h3 class="section-title">Student Details</h3>
+
+<table width="80%" align="center" cellpadding="10" cellspacing="0" border="1" id="profileTable" style="display:none;">
+    <tr bgcolor="#D6EAF8">
+        <th>Registration Number</th>
+        <td id="rno"></td>
+    </tr>
+    <tr>
+        <th>Name</th>
+        <td id="name"></td>
+    </tr>
+    <tr>
+        <th>Email</th>
+        <td id="email"></td>
+    </tr>
+    <tr>
+        <th>Mobile Number</th>
+        <td id="mobile"></td>
+    </tr>
+    <tr>
+        <th>Course</th>
+        <td id="course"></td>
+    </tr>
+    <tr>
+        <th>Department</th>
+        <td id="dept"></td>
+    </tr>
+    <tr>
+        <th>GPA</th>
+        <td id="gpa"></td>
+    </tr>
+    <tr>
+        <th>Annual Fees</th>
+        <td id="fees"></td>
+    </tr>
+</table>
+
+<script>
+function getStudent() {
+    var reg = document.getElementById("regno").value;
+
+    if (reg == "7176") {
+        document.getElementById("profileTable").style.display = "table";
+        document.getElementById("rno").innerHTML = "7176";
+        document.getElementById("name").innerHTML = "Sudeepthi";
+        document.getElementById("email").innerHTML = "info@sudeepthiuniversity.com";
+        document.getElementById("mobile").innerHTML = "9876543210";
+        document.getElementById("course").innerHTML = "Int.Mtech";
+        document.getElementById("dept").innerHTML = "Software Engineering";
+        document.getElementById("gpa").innerHTML = "8.6";
+        document.getElementById("fees").innerHTML = "₹2,00,000 / year";
+    } else {
+        alert("Student record not found");
+    }
+}
+</script>
+
+</body>
+</html>
