@@ -10,7 +10,7 @@ A university website developed using HTML, CSS and JavaScript to provide informa
 - Placement information
 - Department information
 - Contact page
-- Navigation menu
+  
 
 ## Technologies Used
 - HTML
