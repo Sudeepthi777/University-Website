@@ -11,7 +11,6 @@ A university website developed using HTML, CSS and JavaScript to provide informa
 - Department information
 - Contact page
   
-
 ## Technologies Used
 - HTML
 - CSS
